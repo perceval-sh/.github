@@ -1,7 +1,7 @@
 <a href="https://www.perceval.sh">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="perceval-logo-horizontal-sombre.svg">
-    <img src="perceval-logo-horizontal.svg" alt="Perceval" width="320">
+    <source media="(prefers-color-scheme: dark)" srcset="perceval-logo-horizontal-signature-sombre.svg">
+    <img src="perceval-logo-horizontal-signature.svg" alt="PERCEVAL, logiciel, cyber, IA" width="320">
   </picture>
 </a>
 
